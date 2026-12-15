@@ -20,7 +20,7 @@
     <properties>
         <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <jsoup.version>1.21.2</jsoup.version>
+        <jsoup.version>1.23.2</jsoup.version>
         <java-diff-utils.version>4.15</java-diff-utils.version>
         <wiremock.version>3.13.1</wiremock.version>
     </properties>
